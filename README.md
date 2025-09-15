@@ -16,10 +16,9 @@ This is a basic Python web-scraping app that fetches job listings for Python dev
 ## 💻 Tech / Requirements
 
 - Python 3.x  
-- Packages used may include (depending on code):  
+- Packages used may include:  
   - `requests` (for HTTP requests)  
-  - `BeautifulSoup` (for HTML parsing)  
-  - Possibly `pandas` or built-in modules (for saving, processing)  
+  - `BeautifulSoup` (for HTML parsing)   
 - Check `requirements.txt` for the exact dependencies.
 
 ---
